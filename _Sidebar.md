@@ -1,5 +1,5 @@
 ## Server Setup
-+ Installation
++ [Installation](https://github.com/mcSw4p/BungeeSpider-Suite/wiki/Installation)
 + Configuration
 + Email Setup 
 
