@@ -12,7 +12,7 @@
 
 ### BungeeSpider-Server files
 + BungeeCord Plugin
-+ Mail and Activation Libs
++ [Java Mail](https://java.net/projects/javamail/pages/Home) and [Activation](http://www.oracle.com/technetwork/articles/java/index-135046.html) Libs
 
 ### BungeeSpider-Client files
 + Spigot/Bukkit Plugin
@@ -23,8 +23,15 @@
 1. Create a new folder in the plugins folder of the BungeeCord Proxy called '*lib*'.
 1. Place(rename if needed) '*mail.jar*' and '*activation.jar*' inside your new '*lib*' folder.
 1. Start your BungeeCord Proxy.
+  
+Plugins Folder:  
+![Plugins folder Structure](http://i.imgur.com/yJFmnIY.png)  
+lib Folder:  
+![lib folder Structure](http://i.imgur.com/wgFauZ2.png)  
 
-You should 3 messages with the '*[BSS]*' prefix and one should say 'Starting Server Connection server.'. If not please try changing the port number to a open and unused port then retry. If that does not work please retry the above steps. Your BungeeCord Proxy now has BungeeSpider-Server enabled, you now need to setup each of your 'client' or Spigot/Craftbukkit servers with BungeeSpider-Client. 
+You should see some messages with the '*[BSS]*' prefix and one should say 'Starting Server Connection server.'. If not please try changing the port number to a open and unused port then retry. If that does not work please retry the above steps.  
+![BungeeCord Proxy Console](http://i.imgur.com/TyxmIPU.png)  
+ Your BungeeCord Proxy now has BungeeSpider-Server enabled, you now need to setup each of your 'client' or Spigot/Craftbukkit servers with BungeeSpider-Client. 
 
 \* A good idea is to go into the 'ip_table.yml' config and switch '*unrecognized-ip-allow*' to true and in the 'serverprops.yml' switch '*debug*' to true also. You can switch them back once you are done installing. It helps obtain the ip address you will need to add. You will need to stop the proxy to edit the files. 
 - - - -
@@ -33,7 +40,9 @@ You should 3 messages with the '*[BSS]*' prefix and one should say 'Starting Ser
 2. Start then stop your Spigot/Craftbukkit.
 2. Configure your BungeeSpider-Server settings in the 'config.yml' on the Spigot/Craftbukkit server.
 2. Start your Spigot/Craftbukkit server.
-
+  
+Plugins Folder:  
+![Plugins Folder Structure](http://i.imgur.com/E5F1FNd.png)  
 \* Take note of your servers ip address  
 Now you can jump over to your BungeeCord Proxy console.
 
