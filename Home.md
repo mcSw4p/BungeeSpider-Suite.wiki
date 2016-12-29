@@ -1,4 +1,4 @@
-# BungeeSpider-Suite Wiki
+ ![BungeeSpider Wiki Logo](http://i.imgur.com/96PhdRu.png)  
 Welcome to the BungeeSpider-Suite wiki! Here you will find information on how to setup your BungeeSpider equipped server. There is also examples of Addons so you can build your own if you need to.
 
 ## What is BungeeSpider-Suite
