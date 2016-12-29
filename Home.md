@@ -9,7 +9,7 @@ BungeeSpider Server(BSS) uses sockets to send information about each server back
 
 ## Pages
 ### Server Owners
-+ Installation
++ [Installation](https://github.com/mcSw4p/BungeeSpider-Suite/wiki/Installation)
 + Configuration
 + Email Setup
 
