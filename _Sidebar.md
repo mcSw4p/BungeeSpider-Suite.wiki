@@ -5,5 +5,5 @@
 
 ## Developer Setup
 + Server Messages
-+ Creating a project
++ [Creating a project](https://github.com/mcSw4p/BungeeSpider-Suite/wiki/Create-a-Project)
 + Using the API
