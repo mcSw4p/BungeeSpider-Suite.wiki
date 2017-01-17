@@ -15,8 +15,8 @@ BungeeSpider Server(BSS) uses sockets to send information about each server back
 
 ### Developers
 + Server Messages
-+ Creating a project
-+ Using the API
++ [Creating a project](https://github.com/mcSw4p/BungeeSpider-Suite/wiki/Create-a-Project)
++ Using the APIs
 
 ### Authors
 * **Sw4p** - [mcSw4p](https://github.com/mcSw4p)
