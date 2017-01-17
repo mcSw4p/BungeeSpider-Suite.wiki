@@ -1,5 +1,5 @@
 # Installing BungeeSpider-Suite 
-- - - -
+
 ## Prerequisites 
 + To install you first need a BungeeCord Proxy server running the proper version. 
 + You will also need Spigot/Craftbukkit servers. They do not have to be connected to the BungeeCord Proxy but they do need an active Internet connection.
@@ -17,7 +17,7 @@
 ### BungeeSpider-Client files
 + Spigot/Bukkit Plugin
 
-- - - -
+
 ## Installing BungeeSpider-Server
 1. Place '*BungeeSpider-Server.jar*' into your plugins folder on your BungeeCord Proxy.
 1. Create a new folder in the plugins folder of the BungeeCord Proxy called '*lib*'.
@@ -34,7 +34,7 @@ You should see some messages with the '*[BSS]*' prefix and one should say 'Start
  Your BungeeCord Proxy now has BungeeSpider-Server enabled, you now need to setup each of your 'client' or Spigot/Craftbukkit servers with BungeeSpider-Client. 
 
 \* A good idea is to go into the 'ip_table.yml' config and switch '*unrecognized-ip-allow*' to true and in the 'serverprops.yml' switch '*debug*' to true also. You can switch them back once you are done installing. It helps obtain the ip address you will need to add. You will need to stop the proxy to edit the files. 
-- - - -
+
 ## Installing BungeeSpider-Client
 2. Place '*BungeeSpider-Client.jar*' into your plugins folder on your Spigot/CraftBukkit server.
 2. Start then stop your Spigot/Craftbukkit.
